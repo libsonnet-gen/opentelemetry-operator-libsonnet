@@ -1,0 +1,10 @@
+{
+  "description": "opentelemetry-operator jsonnet library",
+  "groups": "opentelemetry.io",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/open-telemetry/opentelemetry-operator",
+    "assets": "opentelemetry-operator.yaml",
+    "versionLimit": 4
+  }
+}
